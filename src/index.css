@@ -1,0 +1,30 @@
+:root {
+  --bg:    #080808;
+  --bg2:   #101010;
+  --bg3:   #161616;
+  --bg4:   #1E1E1E;
+  --v:     #8B5CF6;
+  --v2:    #A78BFA;
+  --text1: #F0F0F0;
+  --text2: #888;
+  --text3: #444;
+  --b:     rgba(255,255,255,0.06);
+  --b2:    rgba(255,255,255,0.10);
+  --vb:    rgba(139,92,246,0.2);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; height: 100dvh; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text1);
+  overflow: hidden;
+}
+
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-thumb { background: var(--bg4); border-radius: 2px; }
+
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; font-family: 'DM Sans', sans-serif; }
+input, textarea { font-family: 'DM Sans', sans-serif; }

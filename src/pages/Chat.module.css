@@ -1,0 +1,20 @@
+.wrap { display: flex; flex-direction: column; height: 100%; height: 100dvh; }
+.header { display: flex; align-items: center; justify-content: space-between; padding: 0 18px; height: 54px; border-bottom: 1px solid var(--b); background: var(--bg2); flex-shrink: 0; }
+.logo { display: flex; align-items: center; gap: 10px; }
+.logoMark { width: 30px; height: 30px; background: var(--v); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 14px; color: #fff; }
+.logoName { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; color: var(--text1); letter-spacing: -.3px; }
+.logoSub { font-size: 10px; color: var(--text3); margin-top: 1px; }
+.headerRight { display: flex; align-items: center; gap: 8px; }
+.status { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--text3); }
+.statusDot { width: 6px; height: 6px; border-radius: 50%; background: var(--v); }
+.hBtn { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--b2); background: transparent; color: var(--text2); display: flex; align-items: center; justify-content: center; font-size: 14px; transition: background .15s; }
+.hBtn:hover { background: var(--bg3); }
+.body { display: flex; flex: 1; overflow: hidden; }
+.main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+.welcome { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 20px; text-align: center; gap: 10px; }
+.welcomeIcon { width: 52px; height: 52px; background: rgba(139,92,246,0.1); border: 1px solid rgba(139,92,246,0.2); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: var(--v2); }
+.welcomeTitle { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 21px; color: var(--text1); letter-spacing: -.3px; }
+.welcomeSub { font-size: 13.5px; color: var(--text2); max-width: 300px; line-height: 1.7; }
+.chips { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; margin-top: 8px; }
+.chip { font-size: 12px; padding: 6px 13px; border-radius: 20px; border: 1px solid var(--b2); background: var(--bg2); color: var(--text2); transition: all .15s; }
+.chip:hover { border-color: var(--v); color: var(--v2); }

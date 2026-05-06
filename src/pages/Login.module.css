@@ -1,0 +1,23 @@
+.wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; background: var(--bg); }
+.card { width: 100%; max-width: 380px; }
+.logo { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; justify-content: center; }
+.logoMark { width: 36px; height: 36px; background: var(--v); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; color: #fff; }
+.logoName { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: var(--text1); letter-spacing: -.3px; }
+.title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: var(--text1); margin-bottom: 6px; text-align: center; }
+.subtitle { font-size: 13.5px; color: var(--text3); text-align: center; margin-bottom: 28px; }
+.googleBtn { width: 100%; padding: 11px 16px; border-radius: 10px; border: 1px solid var(--b2); background: var(--bg2); color: var(--text1); font-size: 14px; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 10px; transition: all .15s; margin-bottom: 20px; }
+.googleBtn:hover { background: var(--bg3); border-color: rgba(255,255,255,0.18); }
+.googleBtn:disabled { opacity: .5; cursor: not-allowed; }
+.divider { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+.dividerLine { flex: 1; height: 1px; background: var(--b); }
+.dividerTxt { font-size: 12px; color: var(--text3); }
+.field { margin-bottom: 14px; }
+.label { font-size: 12px; color: var(--text2); margin-bottom: 5px; display: block; }
+.input { width: 100%; background: var(--bg2); border: 1px solid var(--b2); border-radius: 9px; padding: 11px 14px; font-size: 14px; color: var(--text1); outline: none; transition: border-color .15s; }
+.input:focus { border-color: var(--v); }
+.input::placeholder { color: var(--text3); }
+.error { font-size: 12.5px; color: #EF4444; margin: 12px 0; padding: 10px; background: rgba(239,68,68,0.08); border-radius: 8px; border: 1px solid rgba(239,68,68,0.15); }
+.submitBtn { width: 100%; padding: 12px; border-radius: 10px; border: none; background: var(--v); color: #fff; font-size: 14px; font-weight: 500; transition: background .15s; margin-top: 6px; }
+.submitBtn:hover { background: var(--v2); }
+.submitBtn:disabled { background: var(--bg4); color: var(--text3); cursor: not-allowed; }
+.footer { margin-top: 24px; text-align: center; font-size: 12px; color: var(--text3); line-height: 1.7; }
